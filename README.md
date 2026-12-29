@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة azure_search_documents للغة APL
 
 بحث أزور. كلمات عربية للغة APL تلف حزمة Python الحقيقية `azure.search.documents`.
